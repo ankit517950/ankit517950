@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Ankit Kumar</h1>
 <h3 align="center">A passionate Java Backend developer</h3>
 
-- 💬 Ask me about **Java, Spring Boot, Spring MVC, Spring, Rest API, Spring Data JPA, JSP, Servlet, MySQL, Agile, HTML, CSS, and JavaScript**
+- 💬 Ask me about **Java, Spring Boot, MicroServices, Kafka, Rest API, Spring Data JPA, JSP, Servlet, Collections, Core Java, Oracle DB, MySQL, Angular**
 
 - 📫 How to reach me **ankitmy2019@gmail.com**
 
