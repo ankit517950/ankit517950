@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Ankit Kumar</h1>
-<h3 align="center">A passionate Java Backend developer</h3>
+<h3 align="center">Java Full Stack Developer</h3>
 
 - 💬 Ask me about **Java, Spring Boot, MicroServices, Kafka, Rest API, Spring Data JPA, JSP, Servlet, Collections, Core Java, Oracle DB, MySQL, Angular**
 
